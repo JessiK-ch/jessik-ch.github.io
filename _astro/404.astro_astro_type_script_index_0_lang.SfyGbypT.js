@@ -1,0 +1,1 @@
+if(location.pathname===`/en`||location.pathname.startsWith(`/en/`)){let e=document.querySelector(`[data-nf]`);e?.querySelector(`[data-lang="de"]`)?.setAttribute(`hidden`,``),e?.querySelector(`[data-lang="en"]`)?.removeAttribute(`hidden`),document.documentElement.lang=`en-GB`,document.title=`Nothing hangs here - Jessi K.`}
